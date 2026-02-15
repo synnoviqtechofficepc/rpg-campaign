@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Changelog - Campaign Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-dragon"></i>
+                <span>Campaign Manager</span>
+            </div>
+            <div class="nav-menu">
+                <div class="dropdown">
+                    <button class="nav-link dropdown-toggle">
+                        Home <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="index.html" class="dropdown-item">Home Page 1</a>
+                        <a href="home-2.html" class="dropdown-item">Home Page 2</a>
+                    </div>
+                </div>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="integrations.html" class="nav-link">Integrations</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                
+                <div class="nav-controls">
+                    <button id="themeToggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                    <button id="rtlToggle" class="icon-btn"><i class="fas fa-align-right"></i></button>
+                    <button id="loginBtn" class="btn-primary">Login</button>
+                    <button id="logoutBtn" class="btn-secondary" style="display: none;">Logout</button>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Changelog</h1>
+            <p>Track our latest features, improvements, and bug fixes</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="changelog-container">
+                <div class="changelog-entry">
+                    <div class="changelog-date">
+                        <div class="changelog-version">v2.5.0</div>
+                        <div class="changelog-time">February 15, 2026</div>
+                    </div>
+                    <div class="changelog-content">
+                        <h3>Major Feature Update</h3>
+                        <div class="changelog-section">
+                            <h4><i class="fas fa-star"></i> New Features</h4>
+                            <ul>
+                                <li>Introduced Advanced Timeline Management with visual timeline editor and automated event linking</li>
+                                <li>Added Campaign Templates library with 50+ pre-built campaign structures for various settings</li>
+                                <li>Implemented Real-time Collaboration features including live cursor tracking and simultaneous editing</li>
+                                <li>Launched Mobile App for iOS and Android with full offline support</li>
+                            </ul>
+                        </div>
+                        <div class="changelog-section">
+                            <h4><i class="fas fa-wrench"></i> Improvements</h4>
+                            <ul>
+                                <li>Enhanced character sheet performance by 40% for faster load times</li>
+                                <li>Improved search functionality with fuzzy matching and advanced filters</li>
+                                <li>Redesigned NPC database interface for better usability</li>
+                            </ul>
+                        </div>
+                        <div class="changelog-section">
+                            <h4><i class="fas fa-bug"></i> Bug Fixes</h4>
+                            <ul>
+                                <li>Fixed issue where spell slot tracking wasn't syncing correctly across devices</li>
+                                <li>Resolved initiative tracker sorting problems with tied initiative scores</li>
+                                <li>Corrected character level-up calculations for multiclass characters</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="changelog-entry">
+                    <div class="changelog-date">
+                        <div class="changelog-version">v2.4.2</div>
+                        <div class="changelog-time">January 28, 2026</div>
+                    </div>
+                    <div class="changelog-content">
+                        <h3>Performance & Stability</h3>
+                        <div class="changelog-section">
+                            <h4><i class="fas fa-wrench"></i> Improvements</h4>
+                            <ul>
+                                <li>Optimized database queries for campaigns with large NPC rosters (500+ NPCs)</li>
+                                <li>Improved image upload compression to save storage space</li>
+                                <li>Enhanced session notes autosave reliability</li>
+                            </ul>
+                        </div>
+                        <div class="changelog-section">
+                            <h4><i class="fas fa-bug"></i> Bug Fixes</h4>
+                            <ul>
+                                <li>Fixed Discord webhook notifications not triggering for certain events</li>
+                                <li>Resolved formatting issues in exported PDF character sheets</li>
+                                <li>Corrected timezone display problems in session scheduling</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="changelog-entry">
+                    <div class="changelog-date">
+                        <div class="changelog-version">v2.4.0</div>
+                        <div class="changelog-time">January 10, 2026</div>
+                    </div>
+                    <div class="changelog-content">
+                        <h3>Integration Expansion</h3>
+                        <div class="changelog-section">
+                            <h4><i class="fas fa-star"></i> New Features</h4>
+                            <ul>
+                                <li>Added Spotify integration for in-app music playback and playlist management</li>
+                                <li>Implemented Google Drive backup with automatic daily sync</li>
+                                <li>Introduced API webhooks for custom event triggers</li>
+                            </ul>
+                        </div>
+                        <div class="changelog-section">
+                            <h4><i class="fas fa-wrench"></i> Improvements</h4>
+                            <ul>
+                                <li>Enhanced Roll20 integration with bidirectional character sheet sync</li>
+                                <li>Improved API documentation with interactive examples</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="changelog-entry">
+                    <div class="changelog-date">
+                        <div class="changelog-version">v2.3.5</div>
+                        <div class="changelog-time">December 20, 2025</div>
+                    </div>
+                    <div class="changelog-content">
+                        <h3>Holiday Update</h3>
+                        <div class="changelog-section">
+                            <h4><i class="fas fa-star"></i> New Features</h4>
+                            <ul>
+                                <li>Added campaign sharing via public links with customizable permissions</li>
+                                <li>Implemented advanced dice roller with custom dice notation support</li>
+                                <li>Introduced character portrait generator using AI</li>
+                            </ul>
+                        </div>
+                        <div class="changelog-section">
+                            <h4><i class="fas fa-bug"></i> Bug Fixes</h4>
+                            <li>Fixed inventory weight calculations including equipped items</li>
+                            <li>Resolved issue with custom spell list management</li>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="changelog-entry">
+                    <div class="changelog-date">
+                        <div class="changelog-version">v2.3.0</div>
+                        <div class="changelog-time">November 15, 2025</div>
+                    </div>
+                    <div class="changelog-content">
+                        <h3>Major Quality of Life Update</h3>
+                        <div class="changelog-section">
+                            <h4><i class="fas fa-star"></i> New Features</h4>
+                            <ul>
+                                <li>Launched Session Recap Generator with AI-powered summaries</li>
+                                <li>Added Relationship Mapping tool for tracking NPC connections</li>
+                                <li>Implemented Faction Management system with reputation tracking</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About Campaign Manager</h4>
+                    <p>The most comprehensive D&D campaign management tool designed to help Game Masters organize their worlds and run unforgettable sessions. Built with passion by tabletop enthusiasts for the RPG community.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-reddit"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="features.html">Features Overview</a></li>
+                        <li><a href="pricing.html">Pricing Plans</a></li>
+                        <li><a href="integrations.html">Integrations & API</a></li>
+                        <li><a href="documentation.html">Documentation</a></li>
+                        <li><a href="changelog.html">Changelog & Updates</a></li>
+                        <li><a href="status.html">System Status</a></li>
+                        <li><a href="404.html">404 Page</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="getting-started.html">Getting Started Guide</a></li>
+                        <li><a href="video-tutorials.html">Video Tutorials</a></li>
+                        <li><a href="campaign-templates.html">Campaign Templates</a></li>
+                        <li><a href="character-templates.html">Character Sheet Templates</a></li>
+                        <li><a href="community-forums.html">Community Forums</a></li>
+                        <li><a href="support-center.html">Support Center</a></li>
+                        <li><a href="api-docs.html">API Documentation</a></li>
+                        <li><a href="developer-resources.html">Developer Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="story.html">Our Story</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="press.html">Press Kit</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Campaign Manager. All rights reserved. Made with <i class="fas fa-heart"></i> for the D&D community.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

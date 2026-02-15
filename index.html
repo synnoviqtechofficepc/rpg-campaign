@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D&D Campaign Manager - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-dragon"></i>
+                <span>Campaign Manager</span>
+            </div>
+            <div class="nav-menu">
+                <div class="dropdown">
+                    <button class="nav-link dropdown-toggle">
+                        Home <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="index.html" class="dropdown-item">Home Page 1</a>
+                        <a href="home-2.html" class="dropdown-item">Home Page 2</a>
+                    </div>
+                </div>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="integrations.html" class="nav-link">Integrations</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                
+                <div class="nav-controls">
+                    <button id="themeToggle" class="icon-btn" title="Toggle Theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button id="rtlToggle" class="icon-btn" title="Toggle RTL">
+                        <i class="fas fa-align-right"></i>
+                    </button>
+                    <button id="loginBtn" class="btn-primary">Login</button>
+                    <button id="logoutBtn" class="btn-secondary" style="display: none;">Logout</button>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Manage Your Campaigns Like a True Dungeon Master</h1>
+                <p class="hero-subtitle">The ultimate dashboard for organizing D&D campaigns, tracking characters, managing notes, and bringing your tabletop adventures to life.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn-large btn-primary">Start Your Campaign</a>
+                    <a href="#demo" class="btn-large btn-outline">Watch Demo</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <i class="fas fa-dice-d20"></i>
+                    <h3>Campaign Tools</h3>
+                    <p>Everything you need in one place</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Overview -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Why Choose Campaign Manager?</h2>
+            <p class="section-subtitle">Built by Game Masters, for Game Masters</p>
+            <div class="grid-3">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-scroll"></i>
+                    </div>
+                    <h3>Campaign Organization</h3>
+                    <p>Keep all your campaign notes, NPCs, locations, and plot threads organized in one intuitive dashboard. Never lose track of important details again.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Character Management</h3>
+                    <p>Players can create and manage their character sheets with full stat tracking, inventory management, and level progression tracking.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map"></i>
+                    </div>
+                    <h3>World Building Tools</h3>
+                    <p>Create detailed worlds with interactive maps, faction tracking, timeline management, and rich lore documentation.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-dice"></i>
+                    </div>
+                    <h3>Digital Dice Roller</h3>
+                    <p>Integrated dice rolling with modifiers, advantage/disadvantage, and roll history. Perfect for both in-person and online games.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Session Notes</h3>
+                    <p>Document each session with timestamps, important events, and player decisions. Automatically generate session summaries.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-share-nodes"></i>
+                    </div>
+                    <h3>Collaboration</h3>
+                    <p>Share campaign information with players with role-based permissions. Control what information each player can see.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Video Section -->
+    <section class="section section-dark" id="demo">
+        <div class="container">
+            <h2 class="section-title">See It In Action</h2>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <i class="fas fa-play-circle"></i>
+                    <p>Watch how Campaign Manager transforms your D&D experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Feature Comparison</h2>
+            <div class="table-responsive">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Free</th>
+                            <th>Pro</th>
+                            <th>Enterprise</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Active Campaigns</td>
+                            <td>1</td>
+                            <td>Unlimited</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Character Sheets</td>
+                            <td>5</td>
+                            <td>Unlimited</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Storage</td>
+                            <td>100MB</td>
+                            <td>10GB</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Player Access</td>
+                            <td>3 players</td>
+                            <td>Unlimited</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Custom Maps</td>
+                            <td><i class="fas fa-times"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>API Access</td>
+                            <td><i class="fas fa-times"></i></td>
+                            <td><i class="fas fa-times"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Priority Support</td>
+                            <td><i class="fas fa-times"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section section-dark">
+        <div class="container text-center">
+            <h2 class="section-title">Ready to Start Your Adventure?</h2>
+            <p class="section-subtitle">Join thousands of Game Masters already using Campaign Manager</p>
+            <a href="#" class="btn-large btn-primary">Get Started Free</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About Campaign Manager</h4>
+                    <p>The most comprehensive D&D campaign management tool designed to help Game Masters organize their worlds and run unforgettable sessions. Built with passion by tabletop enthusiasts for the RPG community.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+                        <a href="#" aria-label="Reddit"><i class="fab fa-reddit"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="features.html">Features Overview</a></li>
+                        <li><a href="pricing.html">Pricing Plans</a></li>
+                        <li><a href="integrations.html">Integrations & API</a></li>
+                        <li><a href="documentation.html">Documentation</a></li>
+                        <li><a href="changelog.html">Changelog & Updates</a></li>
+                        <li><a href="status.html">System Status</a></li>
+                        <li><a href="404.html">404 Page</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="getting-started.html">Getting Started Guide</a></li>
+                        <li><a href="video-tutorials.html">Video Tutorials</a></li>
+                        <li><a href="campaign-templates.html">Campaign Templates</a></li>
+                        <li><a href="character-templates.html">Character Sheet Templates</a></li>
+                        <li><a href="community-forums.html">Community Forums</a></li>
+                        <li><a href="support-center.html">Support Center</a></li>
+                        <li><a href="api-docs.html">API Documentation</a></li>
+                        <li><a href="developer-resources.html">Developer Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="story.html">Our Story</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="press.html">Press Kit</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Campaign Manager. All rights reserved. Made with <i class="fas fa-heart"></i> for the D&D community.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

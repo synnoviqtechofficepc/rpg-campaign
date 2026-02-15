@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Documentation - Campaign Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand"><i class="fas fa-dragon"></i><span>Campaign Manager</span></div>
+            <div class="nav-menu">
+                <div class="dropdown">
+                    <button class="nav-link dropdown-toggle">Home <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="index.html" class="dropdown-item">Home Page 1</a>
+                        <a href="home-2.html" class="dropdown-item">Home Page 2</a>
+                    </div>
+                </div>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="integrations.html" class="nav-link">Integrations</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                
+                <div class="nav-controls">
+                    <button id="themeToggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                    <button id="rtlToggle" class="icon-btn"><i class="fas fa-align-right"></i></button>
+                    <button id="loginBtn" class="btn-primary">Login</button>
+                    <button id="logoutBtn" class="btn-secondary" style="display: none;">Logout</button>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+    <section class="page-header">
+        <div class="container"><h1>API Documentation</h1><p>Complete API reference for developers</p></div>
+    </section>
+    <section class="section">
+        <div class="container">
+<h2>REST API Reference</h2>
+<p>Campaign Manager provides a comprehensive RESTful API for Enterprise customers. Access all platform features programmatically to build custom integrations, automate workflows, and extend functionality.</p>
+
+<div class="grid-2" style="margin-top: 2rem;">
+    <div class="feature-card">
+        <h3><i class="fas fa-code"></i> Authentication</h3>
+        <p>The API uses OAuth 2.0 and API key authentication. Generate API keys from your account settings. Include your key in the Authorization header: <code>Authorization: Bearer YOUR_API_KEY</code></p>
+        <h4 style="margin-top: 1.5rem;">Example Request:</h4>
+        <pre style="background: var(--bg-dark); padding: 1rem; border-radius: 0.25rem; overflow-x: auto; color: #E0E0E0; margin-top: 0.5rem;">
+curl -X GET https://api.campaignmanager.com/v1/campaigns \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -H "Content-Type: application/json"</pre>
+    </div>
+    <div class="feature-card">
+        <h3><i class="fas fa-exchange-alt"></i> Rate Limits</h3>
+        <p>API requests are rate-limited to ensure fair usage and system stability. Rate limits vary by subscription tier and are enforced per API key.</p>
+        <ul style="margin-top: 1rem; margin-left: 1.5rem; color: var(--text-secondary);">
+            <li><strong>Pro:</strong> 10,000 requests/hour</li>
+            <li><strong>Enterprise:</strong> Unlimited</li>
+            <li><strong>Burst limit:</strong> 100 requests/minute</li>
+        </ul>
+        <p style="margin-top: 1rem;">Rate limit information is returned in response headers: X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset.</p>
+    </div>
+</div>
+
+<h2 style="margin-top: 3rem;">Core Endpoints</h2>
+<div class="feature-card" style="margin-top: 1.5rem;">
+    <h3>Campaigns API</h3>
+    <p><strong>Base URL:</strong> <code>/v1/campaigns</code></p>
+    <ul style="margin-top: 1rem; margin-left: 1.5rem; color: var(--text-secondary);">
+        <li><code>GET /campaigns</code> - List all campaigns with pagination and filtering</li>
+        <li><code>GET /campaigns/{id}</code> - Get detailed campaign information</li>
+        <li><code>POST /campaigns</code> - Create new campaign with configuration</li>
+        <li><code>PUT /campaigns/{id}</code> - Update campaign settings and data</li>
+        <li><code>DELETE /campaigns/{id}</code> - Delete campaign (requires confirmation)</li>
+    </ul>
+    <p style="margin-top: 1rem;"><strong>Query Parameters:</strong> page, limit, sort_by, filter_by, search</p>
+</div>
+
+<div class="feature-card" style="margin-top: 1.5rem;">
+    <h3>Characters API</h3>
+    <p><strong>Base URL:</strong> <code>/v1/characters</code></p>
+    <ul style="margin-top: 1rem; margin-left: 1.5rem; color: var(--text-secondary);">
+        <li><code>GET /characters</code> - List characters with campaign filtering</li>
+        <li><code>GET /characters/{id}</code> - Get complete character sheet data</li>
+        <li><code>POST /characters</code> - Create character with stats and equipment</li>
+        <li><code>PUT /characters/{id}</code> - Update character including level progression</li>
+        <li><code>PATCH /characters/{id}/hp</code> - Update hit points quickly during combat</li>
+    </ul>
+</div>
+
+<div class="feature-card" style="margin-top: 1.5rem;">
+    <h3>NPCs API</h3>
+    <p><strong>Base URL:</strong> <code>/v1/npcs</code></p>
+    <ul style="margin-top: 1rem; margin-left: 1.5rem; color: var(--text-secondary);">
+        <li><code>GET /npcs</code> - List NPCs with relationship and faction data</li>
+        <li><code>GET /npcs/{id}</code> - Get NPC details including secrets and motivations</li>
+        <li><code>POST /npcs</code> - Create NPC with personality and stats</li>
+        <li><code>PUT /npcs/{id}</code> - Update NPC information and relationships</li>
+    </ul>
+</div>
+
+<h2 style="margin-top: 3rem;">Webhooks</h2>
+<p>Configure webhooks to receive real-time notifications when events occur in your campaigns. Perfect for building integrations, automation, and custom notifications.</p>
+<div class="grid-2" style="margin-top: 1.5rem;">
+    <div class="feature-card">
+        <h4>Available Events</h4>
+        <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+            <li>campaign.created</li>
+            <li>campaign.updated</li>
+            <li>character.created</li>
+            <li>character.level_up</li>
+            <li>session.started</li>
+            <li>session.ended</li>
+            <li>dice.rolled (if enabled)</li>
+        </ul>
+    </div>
+    <div class="feature-card">
+        <h4>Webhook Configuration</h4>
+        <p>Configure webhooks through the API or dashboard. Each webhook receives POST requests with JSON payloads containing event data. Supports retry logic and delivery confirmation.</p>
+    </div>
+</div>
+
+<div class="feature-card" style="margin-top: 2rem; background: linear-gradient(135deg, var(--primary-color), var(--primary-hover)); color: white;">
+    <h3 style="color: white;"><i class="fas fa-book"></i> Full Documentation</h3>
+    <p style="color: rgba(255,255,255,0.9);">Access the complete API documentation with interactive examples, code snippets in multiple languages, and detailed response schemas.</p>
+    <a href="documentation.html" class="btn-outline" style="margin-top: 1rem; border-color: white; color: white;">View Complete API Docs</a>
+</div>
+</div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About Campaign Manager</h4>
+                    <p>The most comprehensive D&D campaign management tool designed to help Game Masters organize their worlds and run unforgettable sessions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-reddit"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="features.html">Features Overview</a></li>
+                        <li><a href="pricing.html">Pricing Plans</a></li>
+                        <li><a href="integrations.html">Integrations & API</a></li>
+                        <li><a href="documentation.html">Documentation</a></li>
+                        <li><a href="changelog.html">Changelog & Updates</a></li>
+                        <li><a href="status.html">System Status</a></li>
+                        <li><a href="404.html">404 Page</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="getting-started.html">Getting Started Guide</a></li>
+                        <li><a href="video-tutorials.html">Video Tutorials</a></li>
+                        <li><a href="campaign-templates.html">Campaign Templates</a></li>
+                        <li><a href="character-templates.html">Character Sheet Templates</a></li>
+                        <li><a href="community-forums.html">Community Forums</a></li>
+                        <li><a href="support-center.html">Support Center</a></li>
+                        <li><a href="api-docs.html">API Documentation</a></li>
+                        <li><a href="developer-resources.html">Developer Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="story.html">Our Story</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="press.html">Press Kit</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Campaign Manager. All rights reserved. Made with <i class="fas fa-heart"></i> for the D&D community.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

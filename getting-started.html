@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting Started Guide - Campaign Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-dragon"></i>
+                <span>Campaign Manager</span>
+            </div>
+            <div class="nav-menu">
+                <div class="dropdown">
+                    <button class="nav-link dropdown-toggle">
+                        Home <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="index.html" class="dropdown-item">Home Page 1</a>
+                        <a href="home-2.html" class="dropdown-item">Home Page 2</a>
+                    </div>
+                </div>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="integrations.html" class="nav-link">Integrations</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                
+                <div class="nav-controls">
+                    <button id="themeToggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                    <button id="rtlToggle" class="icon-btn"><i class="fas fa-align-right"></i></button>
+                    <button id="loginBtn" class="btn-primary">Login</button>
+                    <button id="logoutBtn" class="btn-secondary" style="display: none;">Logout</button>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Getting Started Guide</h1>
+            <p>Your complete guide to launching your first campaign in Campaign Manager</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="docs-layout">
+                <aside class="docs-sidebar">
+                    <h3>Quick Navigation</h3>
+                    <ul>
+                        <li><a href="#introduction">Introduction</a></li>
+                        <li><a href="#account-setup">Account Setup</a></li>
+                        <li><a href="#first-campaign">First Campaign</a></li>
+                        <li><a href="#inviting-players">Inviting Players</a></li>
+                        <li><a href="#session-prep">Session Preparation</a></li>
+                        <li><a href="#best-practices">Best Practices</a></li>
+                    </ul>
+                </aside>
+                <div class="docs-content">
+                    <section id="introduction">
+                        <h2>Welcome to Campaign Manager</h2>
+                        <p>Campaign Manager is designed to be the ultimate tool for tabletop RPG Game Masters and players. Whether you're running your first session or managing a complex multi-year campaign, this platform provides everything you need to organize, plan, and execute memorable gaming experiences.</p>
+                        
+                        <p>This comprehensive guide will walk you through every step of getting started, from creating your account to running your first session. By the end of this guide, you'll be fully equipped to leverage all of Campaign Manager's powerful features to enhance your tabletop gaming experience.</p>
+
+                        <div class="feature-card" style="margin-top: 2rem;">
+                            <h3><i class="fas fa-lightbulb"></i> What You'll Learn</h3>
+                            <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                                <li>How to set up your account and profile for optimal use</li>
+                                <li>Creating and configuring your first campaign from scratch</li>
+                                <li>Managing players, permissions, and collaborative features</li>
+                                <li>Organizing campaign materials, NPCs, locations, and storylines</li>
+                                <li>Preparing for sessions efficiently with built-in tools</li>
+                                <li>Best practices from experienced Game Masters</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section id="account-setup">
+                        <h2>Step 1: Account Setup</h2>
+                        
+                        <h3>Creating Your Account</h3>
+                        <p>Getting started with Campaign Manager is quick and easy. Visit the homepage and click the "Sign Up" button in the navigation bar. You'll need to provide:</p>
+                        <ul style="margin-left: 1.5rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            <li><strong>Email Address:</strong> Use an email you check regularly for notifications and updates</li>
+                            <li><strong>Password:</strong> Choose a strong password with at least 8 characters, including numbers and symbols</li>
+                            <li><strong>Display Name:</strong> This is how other players will see you in the system</li>
+                        </ul>
+
+                        <p>After submitting your information, you'll receive a verification email. Click the link in the email to activate your account. This security step ensures that your campaigns and data remain protected.</p>
+
+                        <h3>Configuring Your Profile</h3>
+                        <p>Once your account is activated, take a few minutes to complete your profile. Navigate to your profile settings by clicking your avatar in the top right corner. Here you can:</p>
+                        
+                        <div class="grid-2" style="margin-top: 1rem; margin-bottom: 2rem;">
+                            <div class="feature-card">
+                                <h4>Profile Information</h4>
+                                <p>Add a profile picture to personalize your account. This helps players recognize you in shared campaigns. You can also add a bio describing your gaming experience, preferred play styles, and favorite RPG systems.</p>
+                            </div>
+                            <div class="feature-card">
+                                <h4>Preferences & Settings</h4>
+                                <p>Set your time zone for accurate session scheduling. Choose notification preferences for campaign updates, player messages, and system announcements. Configure privacy settings to control who can see your profile and campaigns.</p>
+                            </div>
+                        </div>
+
+                        <h3>Understanding Your Dashboard</h3>
+                        <p>Your dashboard is the central hub of Campaign Manager. When you first log in, you'll see several key areas:</p>
+                        <ul style="margin-left: 1.5rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            <li><strong>Active Campaigns:</strong> Quick access to all campaigns you're running or participating in</li>
+                            <li><strong>Recent Activity:</strong> Updates from your campaigns, including player actions and scheduled sessions</li>
+                            <li><strong>Quick Actions:</strong> Shortcuts to create new campaigns, characters, or session notes</li>
+                            <li><strong>Resources Library:</strong> Access to templates, guides, and community content</li>
+                        </ul>
+                    </section>
+
+                    <section id="first-campaign">
+                        <h2>Step 2: Creating Your First Campaign</h2>
+                        
+                        <h3>Campaign Basics</h3>
+                        <p>Click the "New Campaign" button on your dashboard. You'll be guided through a setup wizard that helps you configure your campaign. Start by providing essential information:</p>
+
+                        <div class="feature-card" style="margin: 1.5rem 0;">
+                            <h4>Campaign Details</h4>
+                            <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                                <li><strong>Campaign Name:</strong> Choose something memorable and evocative that captures the essence of your story</li>
+                                <li><strong>Game System:</strong> Select D&D 5e, Pathfinder, or other supported systems</li>
+                                <li><strong>Setting:</strong> Fantasy, sci-fi, horror, or custom - this helps organize your world-building</li>
+                                <li><strong>Description:</strong> Write a brief overview of the campaign's themes, tone, and expectations</li>
+                                <li><strong>Session Frequency:</strong> How often you plan to play (weekly, bi-weekly, monthly)</li>
+                            </ul>
+                        </div>
+
+                        <h3>World Building Foundation</h3>
+                        <p>With your campaign created, it's time to start building your world. Campaign Manager provides structured tools to help you organize your creative vision:</p>
+
+                        <h4>Creating Locations</h4>
+                        <p>Every campaign needs places for adventures to unfold. Use the Location Manager to create your world's geography. Start with major locations like kingdoms, cities, or planes of existence, then add detail with smaller locations like taverns, dungeons, and points of interest. Each location can include:</p>
+                        <ul style="margin-left: 1.5rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            <li>Detailed descriptions and atmospheric text for players</li>
+                            <li>Custom maps uploaded directly to the location</li>
+                            <li>Connected locations to show travel routes and relationships</li>
+                            <li>Important NPCs who reside in or frequent the location</li>
+                            <li>Historical events that occurred at this location</li>
+                            <li>Current political situation and factional control</li>
+                        </ul>
+
+                        <h4>Developing NPCs</h4>
+                        <p>Non-player characters bring your world to life. The NPC Database helps you create memorable characters with depth and consistency. For each NPC, you can track:</p>
+                        <ul style="margin-left: 1.5rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            <li>Personality traits, ideals, bonds, and flaws</li>
+                            <li>Motivations and secret agendas</li>
+                            <li>Relationships with other NPCs and player characters</li>
+                            <li>Dialogue notes and speech patterns</li>
+                            <li>Plot relevance and story connections</li>
+                            <li>Combat statistics for potential encounters</li>
+                        </ul>
+
+                        <h4>Planning Story Arcs</h4>
+                        <p>Use the Story Arc system to organize your narrative. Create arcs for main quests, side quests, and character-specific storylines. Link related NPCs, locations, and events to each arc. This helps you maintain narrative consistency and ensures important plot threads don't get forgotten as your campaign progresses.</p>
+                    </section>
+
+                    <section id="inviting-players">
+                        <h2>Step 3: Inviting and Managing Players</h2>
+                        
+                        <h3>Player Invitations</h3>
+                        <p>Navigate to your campaign's player management section. You can invite players by email address or by sharing a unique campaign join link. When sending invitations, you can include:</p>
+                        <ul style="margin-left: 1.5rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            <li>Welcome message explaining your campaign concept</li>
+                            <li>Character creation guidelines and restrictions</li>
+                            <li>Session zero date and time</li>
+                            <li>House rules or custom modifications to the game system</li>
+                        </ul>
+
+                        <h3>Setting Permissions</h3>
+                        <p>Campaign Manager uses role-based permissions to control what players can see and do. You can create custom permission levels or use these standard roles:</p>
+
+                        <div class="grid-2" style="margin: 1.5rem 0;">
+                            <div class="feature-card">
+                                <h4><i class="fas fa-user-tie"></i> Game Master</h4>
+                                <p>Full access to all campaign features including GM-only notes, NPC secrets, plot information, and player character data. Can edit all content and manage player permissions.</p>
+                            </div>
+                            <div class="feature-card">
+                                <h4><i class="fas fa-user-friends"></i> Co-GM</h4>
+                                <p>Similar to GM access but can be restricted from certain sensitive areas. Perfect for assistant GMs or rotating GM campaigns where multiple people share storytelling duties.</p>
+                            </div>
+                            <div class="feature-card">
+                                <h4><i class="fas fa-user"></i> Player</h4>
+                                <p>Access to their own character sheets, public campaign information, shared notes, and party resources. Cannot see GM-only content or other players' private character information.</p>
+                            </div>
+                            <div class="feature-card">
+                                <h4><i class="fas fa-eye"></i> Observer</h4>
+                                <p>Read-only access for spectators, backup players, or people interested in following the campaign without active participation. Great for streaming or recorded sessions.</p>
+                            </div>
+                        </div>
+
+                        <h3>Character Creation</h3>
+                        <p>Once players join your campaign, they can create their characters. As the GM, you can review and approve characters before they become active in the campaign. The character creation process includes:</p>
+                        <ul style="margin-left: 1.5rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            <li>Choosing race, class, and background with automatic stat calculations</li>
+                            <li>Selecting skills, feats, and proficiencies based on their choices</li>
+                            <li>Writing character backstory and personality traits</li>
+                            <li>Establishing goals, bonds, and connections to other party members</li>
+                            <li>Selecting starting equipment and managing inventory</li>
+                        </ul>
+                    </section>
+
+                    <section id="session-prep">
+                        <h2>Step 4: Session Preparation</h2>
+                        
+                        <h3>Planning Tools</h3>
+                        <p>Campaign Manager provides comprehensive tools to help you prepare efficient, engaging sessions. The Session Planner lets you create detailed outlines that keep you organized during gameplay.</p>
+
+                        <h4>Creating Session Outlines</h4>
+                        <p>For each session, create an outline that includes:</p>
+                        <ul style="margin-left: 1.5rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            <li><strong>Session Goals:</strong> What you hope to accomplish narratively</li>
+                            <li><strong>Key Scenes:</strong> Important moments you want to ensure happen</li>
+                            <li><strong>NPC Interactions:</strong> Planned conversations and roleplay moments</li>
+                            <li><strong>Combat Encounters:</strong> Pre-built encounters with creature stats</li>
+                            <li><strong>Puzzles & Challenges:</strong> Non-combat obstacles for variety</li>
+                            <li><strong>Rewards:</strong> Treasure, experience, and plot advancement</li>
+                        </ul>
+
+                        <h4>Encounter Builder</h4>
+                        <p>The built-in Encounter Builder helps you create balanced combat encounters. Select creatures from the monster database, and the system automatically calculates difficulty based on your party's level and composition. You can save encounters to reuse them or modify them for different situations.</p>
+
+                        <h4>Handout Management</h4>
+                        <p>Prepare handouts for your players including maps, letters, item descriptions, and visual aids. Upload images or create text handouts directly in the system. During the session, you can instantly share these handouts with players through their campaign view.</p>
+
+                        <h3>Running the Session</h3>
+                        <p>When session time arrives, Campaign Manager's live session tools help you run smooth, immersive games:</p>
+
+                        <div class="grid-2" style="margin: 1.5rem 0;">
+                            <div class="feature-card">
+                                <h4><i class="fas fa-dice-d20"></i> Dice Roller</h4>
+                                <p>Use the integrated dice roller for both GM and player rolls. Roll privately for GM checks or publicly so players can see results. The roller supports all standard dice types, modifiers, advantage/disadvantage, and keeps a complete roll history for reference.</p>
+                            </div>
+                            <div class="feature-card">
+                                <h4><i class="fas fa-list-ol"></i> Initiative Tracker</h4>
+                                <p>Manage combat with the Initiative Tracker. Add combatants, roll initiative automatically, and track hit points and conditions in real-time. The tracker automatically advances turns and helps you maintain combat flow.</p>
+                            </div>
+                        </div>
+
+                        <h3>Session Notes</h3>
+                        <p>Take notes during your session to track important events, player decisions, and improvised elements. Campaign Manager's note-taking system allows you to:</p>
+                        <ul style="margin-left: 1.5rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            <li>Add timestamps to notes for easy reference later</li>
+                            <li>Tag notes with relevant NPCs, locations, or story arcs</li>
+                            <li>Mark notes as player-visible or GM-only</li>
+                            <li>Generate automatic session summaries from your notes</li>
+                            <li>Share session recaps with players after the game</li>
+                        </ul>
+                    </section>
+
+                    <section id="best-practices">
+                        <h2>Best Practices for Success</h2>
+                        
+                        <h3>Organization Tips</h3>
+                        <div class="feature-card" style="margin: 1.5rem 0;">
+                            <h4>Keep Your Campaign Organized</h4>
+                            <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                                <li>Use consistent naming conventions for NPCs, locations, and items</li>
+                                <li>Tag everything appropriately so you can find it quickly during sessions</li>
+                                <li>Review and update NPC relationships as the campaign progresses</li>
+                                <li>Archive completed story arcs to keep your active list manageable</li>
+                                <li>Back up important notes and export campaign data regularly</li>
+                            </ul>
+                        </div>
+
+                        <h3>Collaboration Strategies</h3>
+                        <p>Campaign Manager is designed for collaboration. Maximize its potential by:</p>
+                        <ul style="margin-left: 1.5rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            <li>Encouraging players to maintain their own character notes and backstories</li>
+                            <li>Using the in-app messaging for between-session roleplaying</li>
+                            <li>Allowing players to contribute to world-building in appropriate ways</li>
+                            <li>Sharing session summaries promptly after each game</li>
+                            <li>Creating party resources that all players can reference</li>
+                        </ul>
+
+                        <h3>Time Management</h3>
+                        <p>Balance preparation with improvisation. Campaign Manager helps you prepare efficiently so you can focus on storytelling during sessions. Experienced GMs recommend:</p>
+                        <ul style="margin-left: 1.5rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            <li>Spending 30-60 minutes preparing for each 3-4 hour session</li>
+                            <li>Having flexible encounters ready for unexpected player actions</li>
+                            <li>Keeping lists of random names, shops, and NPCs for improvisation</li>
+                            <li>Not over-preparing - players will always surprise you</li>
+                            <li>Using session prep templates to speed up your workflow</li>
+                        </ul>
+
+                        <h3>Growing Your Campaign</h3>
+                        <p>As your campaign develops, Campaign Manager grows with you. Take advantage of advanced features as you become more comfortable with the platform. Regularly review analytics to see what content you use most and optimize your workflow accordingly.</p>
+                    </section>
+
+                    <div class="feature-card" style="margin-top: 3rem; background: linear-gradient(135deg, var(--primary-color), var(--primary-hover)); color: white;">
+                        <h3 style="color: white;"><i class="fas fa-rocket"></i> Ready to Begin Your Adventure?</h3>
+                        <p style="color: rgba(255,255,255,0.9); margin-bottom: 1.5rem;">You now have everything you need to start creating amazing tabletop experiences with Campaign Manager. Remember, the best campaigns are built over time through collaboration, creativity, and consistent effort.</p>
+                        <a href="pricing.html" class="btn-large btn-outline" style="border-color: white; color: white;">Start Your Free Trial</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About Campaign Manager</h4>
+                    <p>The most comprehensive D&D campaign management tool designed to help Game Masters organize their worlds and run unforgettable sessions. Built with passion by tabletop enthusiasts for the RPG community.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-reddit"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="features.html">Features Overview</a></li>
+                        <li><a href="pricing.html">Pricing Plans</a></li>
+                        <li><a href="integrations.html">Integrations & API</a></li>
+                        <li><a href="documentation.html">Documentation</a></li>
+                        <li><a href="changelog.html">Changelog & Updates</a></li>
+                        <li><a href="status.html">System Status</a></li>
+                        <li><a href="404.html">404 Page</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="getting-started.html">Getting Started Guide</a></li>
+                        <li><a href="video-tutorials.html">Video Tutorials</a></li>
+                        <li><a href="campaign-templates.html">Campaign Templates</a></li>
+                        <li><a href="character-templates.html">Character Sheet Templates</a></li>
+                        <li><a href="community-forums.html">Community Forums</a></li>
+                        <li><a href="support-center.html">Support Center</a></li>
+                        <li><a href="api-docs.html">API Documentation</a></li>
+                        <li><a href="developer-resources.html">Developer Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="story.html">Our Story</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="press.html">Press Kit</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Campaign Manager. All rights reserved. Made with <i class="fas fa-heart"></i> for the D&D community.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

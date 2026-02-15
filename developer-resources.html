@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Resources - Campaign Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand"><i class="fas fa-dragon"></i><span>Campaign Manager</span></div>
+            <div class="nav-menu">
+                <div class="dropdown">
+                    <button class="nav-link dropdown-toggle">Home <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="index.html" class="dropdown-item">Home Page 1</a>
+                        <a href="home-2.html" class="dropdown-item">Home Page 2</a>
+                    </div>
+                </div>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="integrations.html" class="nav-link">Integrations</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                
+                <div class="nav-controls">
+                    <button id="themeToggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                    <button id="rtlToggle" class="icon-btn"><i class="fas fa-align-right"></i></button>
+                    <button id="loginBtn" class="btn-primary">Login</button>
+                    <button id="logoutBtn" class="btn-secondary" style="display: none;">Logout</button>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+    <section class="page-header">
+        <div class="container"><h1>Developer Resources</h1><p>Tools and guides for developers</p></div>
+    </section>
+    <section class="section">
+        <div class="container">
+<h2>Build with Campaign Manager</h2>
+<p>Campaign Manager provides comprehensive resources for developers building integrations, extensions, and custom tools. Whether you're creating a Discord bot, mobile app, or custom analytics dashboard, we have the tools you need.</p>
+
+<div class="grid-3" style="margin-top: 2rem;">
+    <div class="feature-card">
+        <h3><i class="fab fa-github"></i> SDKs & Libraries</h3>
+        <p>Official SDKs for popular programming languages including Python, JavaScript/Node.js, Ruby, PHP, and Java. Each SDK includes full type definitions, comprehensive documentation, and example projects to get you started quickly.</p>
+    </div>
+    <div class="feature-card">
+        <h3><i class="fas fa-code-branch"></i> Code Examples</h3>
+        <p>Browse hundreds of code examples demonstrating common use cases. From simple character sheet queries to complex campaign analytics, find working code you can adapt for your projects. All examples include detailed comments and error handling.</p>
+    </div>
+    <div class="feature-card">
+        <h3><i class="fas fa-plug"></i> Integration Templates</h3>
+        <p>Pre-built integration templates for popular platforms including Discord bots, Slack apps, webhook processors, and data exporters. Clone, customize, and deploy in minutes rather than starting from scratch.</p>
+    </div>
+</div>
+
+<h2 style="margin-top: 3rem;">Popular Developer Tools</h2>
+<div class="grid-2" style="margin-top: 1.5rem;">
+    <div class="feature-card">
+        <h3>API Testing Environment</h3>
+        <p>Use our sandbox environment to test API calls without affecting production data. Create test campaigns, characters, and NPCs. Perfect for development and integration testing. Sandbox accounts are free and include all Enterprise features.</p>
+        <p style="margin-top: 1rem;"><strong>Sandbox URL:</strong> <code>https://sandbox-api.campaignmanager.com/v1/</code></p>
+    </div>
+    <div class="feature-card">
+        <h3>Postman Collection</h3>
+        <p>Import our complete API collection into Postman for easy testing and exploration. Includes pre-configured requests for all endpoints, environment variables, and authentication setup. Updated with each API version release.</p>
+        <button class="btn-outline" style="margin-top: 1rem;">Download Collection</button>
+    </div>
+</div>
+
+<h2 style="margin-top: 3rem;">Developer Community</h2>
+<div class="feature-card">
+    <h3><i class="fas fa-users"></i> Join Our Developer Community</h3>
+    <p>Connect with other developers building on Campaign Manager. Share your projects, get help with technical issues, and stay updated on API changes and new features. Our developer community includes Campaign Manager engineers who regularly participate in discussions.</p>
+    <ul style="margin-top: 1rem; margin-left: 1.5rem; color: var(--text-secondary);">
+        <li><strong>Discord Server:</strong> Real-time chat with developers and Campaign Manager staff</li>
+        <li><strong>GitHub Discussions:</strong> Long-form technical discussions and feature requests</li>
+        <li><strong>Monthly Developer Updates:</strong> Newsletter covering API changes, new features, and showcase projects</li>
+        <li><strong>Office Hours:</strong> Monthly video calls with Campaign Manager engineers for technical questions</li>
+    </ul>
+</div>
+
+<h2 style="margin-top: 3rem;">Build Your First Integration</h2>
+<div class="feature-card">
+    <h3>Quick Start Tutorial</h3>
+    <p>Follow our 30-minute tutorial to build your first Campaign Manager integration. You'll learn to authenticate, fetch campaign data, create characters, and respond to webhooks. By the end, you'll have a working Discord bot that announces session starts to your gaming group.</p>
+    <a href="getting-started.html" class="btn-primary" style="margin-top: 1rem;">Start Tutorial</a>
+</div>
+</div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About Campaign Manager</h4>
+                    <p>The most comprehensive D&D campaign management tool designed to help Game Masters organize their worlds and run unforgettable sessions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-reddit"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="features.html">Features Overview</a></li>
+                        <li><a href="pricing.html">Pricing Plans</a></li>
+                        <li><a href="integrations.html">Integrations & API</a></li>
+                        <li><a href="documentation.html">Documentation</a></li>
+                        <li><a href="changelog.html">Changelog & Updates</a></li>
+                        <li><a href="status.html">System Status</a></li>
+                        <li><a href="404.html">404 Page</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="getting-started.html">Getting Started Guide</a></li>
+                        <li><a href="video-tutorials.html">Video Tutorials</a></li>
+                        <li><a href="campaign-templates.html">Campaign Templates</a></li>
+                        <li><a href="character-templates.html">Character Sheet Templates</a></li>
+                        <li><a href="community-forums.html">Community Forums</a></li>
+                        <li><a href="support-center.html">Support Center</a></li>
+                        <li><a href="api-docs.html">API Documentation</a></li>
+                        <li><a href="developer-resources.html">Developer Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="story.html">Our Story</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="press.html">Press Kit</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Campaign Manager. All rights reserved. Made with <i class="fas fa-heart"></i> for the D&D community.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

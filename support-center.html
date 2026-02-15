@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Center - Campaign Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand"><i class="fas fa-dragon"></i><span>Campaign Manager</span></div>
+            <div class="nav-menu">
+                <div class="dropdown">
+                    <button class="nav-link dropdown-toggle">Home <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="index.html" class="dropdown-item">Home Page 1</a>
+                        <a href="home-2.html" class="dropdown-item">Home Page 2</a>
+                    </div>
+                </div>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="integrations.html" class="nav-link">Integrations</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                
+                <div class="nav-controls">
+                    <button id="themeToggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                    <button id="rtlToggle" class="icon-btn"><i class="fas fa-align-right"></i></button>
+                    <button id="loginBtn" class="btn-primary">Login</button>
+                    <button id="logoutBtn" class="btn-secondary" style="display: none;">Logout</button>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+    <section class="page-header">
+        <div class="container"><h1>Support Center</h1><p>We're here to help you succeed</p></div>
+    </section>
+    
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Get Help Fast</h2>
+            
+            
+<div class="grid-3">
+    <div class="feature-card">
+        <h3><i class="fas fa-book"></i> Knowledge Base</h3>
+        <p>Search hundreds of articles covering common questions, feature guides, troubleshooting steps, and best practices. Our knowledge base is continuously updated with new content based on user questions and feedback. Most issues can be resolved quickly by searching our comprehensive documentation.</p>
+        <a href="documentation.html" class="btn-outline" style="margin-top: 1rem;">Browse Articles</a>
+    </div>
+    <div class="feature-card">
+        <h3><i class="fas fa-envelope"></i> Email Support</h3>
+        <p>Send detailed questions to our support team. Free users receive responses within 48 hours, Pro users within 24 hours, and Enterprise users get priority support with same-day responses. Include screenshots and describe your issue clearly for faster resolution.</p>
+        <button class="btn-outline" style="margin-top: 1rem;">Contact Support</button>
+    </div>
+    <div class="feature-card">
+        <h3><i class="fas fa-comments"></i> Live Chat</h3>
+        <p>Get instant help during business hours (9 AM - 6 PM EST, Monday-Friday). Live chat is available for Pro and Enterprise subscribers. Our support specialists can screen-share, provide real-time guidance, and resolve most issues during the chat session.</p>
+        <span class="badge" style="background: var(--primary-color); color: white; margin-top: 1rem;">Pro & Enterprise Only</span>
+    </div>
+</div>
+        </div>
+    </section>
+    <section class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Common Topics</h2>
+            <p class="section-subtitle">Quick answers to frequently asked questions</p>
+            
+<div class="faq-grid">
+    <div class="faq-item">
+        <h3>How do I import character data?</h3>
+        <p>Campaign Manager supports importing characters from JSON, CSV, and other campaign management tools. Navigate to your campaign's character section, click "Import Character," and select your file. The system will guide you through mapping fields and validating data before finalizing the import.</p>
+    </div>
+    <div class="faq-item">
+        <h3>Can I use Campaign Manager offline?</h3>
+        <p>The mobile apps support offline mode for viewing and editing content. Changes sync automatically when you reconnect to the internet. However, real-time collaboration features require an active internet connection. We recommend downloading campaign data before sessions in areas with poor connectivity.</p>
+    </div>
+    <div class="faq-item">
+        <h3>How do I backup my campaign?</h3>
+        <p>All campaigns are automatically backed up daily. You can also manually export campaigns anytime from the campaign settings. Exports include all campaign data in multiple formats (JSON, PDF, Markdown). Enterprise users get extended backup retention and can restore from any point in the last 90 days.</p>
+    </div>
+    <div class="faq-item">
+        <h3>What if I need to cancel my subscription?</h3>
+        <p>You can cancel anytime from your account settings. Your subscription remains active until the end of your billing period, and you keep access to all paid features until then. After cancellation, your campaigns remain accessible but some features become limited to free tier capabilities.</p>
+    </div>
+</div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About Campaign Manager</h4>
+                    <p>The most comprehensive D&D campaign management tool designed to help Game Masters organize their worlds and run unforgettable sessions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-reddit"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="features.html">Features Overview</a></li>
+                        <li><a href="pricing.html">Pricing Plans</a></li>
+                        <li><a href="integrations.html">Integrations & API</a></li>
+                        <li><a href="documentation.html">Documentation</a></li>
+                        <li><a href="changelog.html">Changelog & Updates</a></li>
+                        <li><a href="status.html">System Status</a></li>
+                        <li><a href="404.html">404 Page</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="getting-started.html">Getting Started Guide</a></li>
+                        <li><a href="video-tutorials.html">Video Tutorials</a></li>
+                        <li><a href="campaign-templates.html">Campaign Templates</a></li>
+                        <li><a href="character-templates.html">Character Sheet Templates</a></li>
+                        <li><a href="community-forums.html">Community Forums</a></li>
+                        <li><a href="support-center.html">Support Center</a></li>
+                        <li><a href="api-docs.html">API Documentation</a></li>
+                        <li><a href="developer-resources.html">Developer Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="story.html">Our Story</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="press.html">Press Kit</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Campaign Manager. All rights reserved. Made with <i class="fas fa-heart"></i> for the D&D community.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

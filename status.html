@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Status - Campaign Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-dragon"></i>
+                <span>Campaign Manager</span>
+            </div>
+            <div class="nav-menu">
+                <div class="dropdown">
+                    <button class="nav-link dropdown-toggle">
+                        Home <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="index.html" class="dropdown-item">Home Page 1</a>
+                        <a href="home-2.html" class="dropdown-item">Home Page 2</a>
+                    </div>
+                </div>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="integrations.html" class="nav-link">Integrations</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                
+                <div class="nav-controls">
+                    <button id="themeToggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                    <button id="rtlToggle" class="icon-btn"><i class="fas fa-align-right"></i></button>
+                    <button id="loginBtn" class="btn-primary">Login</button>
+                    <button id="logoutBtn" class="btn-secondary" style="display: none;">Logout</button>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <section class="hero-alt">
+        <div class="hero-alt-content">
+            <div class="badge">Live Status</div>
+            <h1>System Status</h1>
+            <p class="hero-subtitle">Real-time monitoring of all Campaign Manager services and infrastructure</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="status-overview" style="text-align: center; margin-bottom: 3rem; padding: 2rem; background: var(--bg-card); border-radius: var(--radius-xl); border: 1px solid var(--border-light); box-shadow: var(--shadow-lg);">
+                <div style="width: 80px; height: 80px; margin: 0 auto 1rem; background: linear-gradient(135deg, var(--success), #059669); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-xl);">
+                    <i class="fas fa-check-circle" style="font-size: 3rem; color: white;"></i>
+                </div>
+                <h2 style="margin-bottom: 0.5rem; color: var(--text-primary);">All Systems Operational</h2>
+                <p style="color: var(--text-secondary); margin: 0;">Last updated: February 15, 2026 at 14:30 UTC</p>
+            </div>
+
+            <h2 style="font-size: 1.75rem; margin-bottom: 1.5rem; color: var(--text-primary);">Service Status</h2>
+            
+            <div class="service-status-grid">
+                <div class="service-status">
+                    <div class="service-name">Web Application</div>
+                    <div class="status-indicator operational">
+                        <i class="fas fa-circle"></i>
+                        Operational
+                    </div>
+                </div>
+                
+                <div class="service-status">
+                    <div class="service-name">API Services</div>
+                    <div class="status-indicator operational">
+                        <i class="fas fa-circle"></i>
+                        Operational
+                    </div>
+                </div>
+                
+                <div class="service-status">
+                    <div class="service-name">Database</div>
+                    <div class="status-indicator operational">
+                        <i class="fas fa-circle"></i>
+                        Operational
+                    </div>
+                </div>
+                
+                <div class="service-status">
+                    <div class="service-name">Authentication</div>
+                    <div class="status-indicator operational">
+                        <i class="fas fa-circle"></i>
+                        Operational
+                    </div>
+                </div>
+                
+                <div class="service-status">
+                    <div class="service-name">File Storage</div>
+                    <div class="status-indicator operational">
+                        <i class="fas fa-circle"></i>
+                        Operational
+                    </div>
+                </div>
+                
+                <div class="service-status">
+                    <div class="service-name">Real-time Sync</div>
+                    <div class="status-indicator operational">
+                        <i class="fas fa-circle"></i>
+                        Operational
+                    </div>
+                </div>
+                
+                <div class="service-status">
+                    <div class="service-name">Discord Integration</div>
+                    <div class="status-indicator operational">
+                        <i class="fas fa-circle"></i>
+                        Operational
+                    </div>
+                </div>
+                
+                <div class="service-status">
+                    <div class="service-name">Email Notifications</div>
+                    <div class="status-indicator operational">
+                        <i class="fas fa-circle"></i>
+                        Operational
+                    </div>
+                </div>
+            </div>
+
+            <div class="uptime-stats">
+                <h2 style="font-size: 1.75rem; margin-bottom: 1.5rem; color: var(--text-primary);">Uptime Statistics</h2>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <div class="stat-value">99.98%</div>
+                        <div class="stat-label">30 Days</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">99.95%</div>
+                        <div class="stat-label">90 Days</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">99.92%</div>
+                        <div class="stat-label">365 Days</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">24/7</div>
+                        <div class="stat-label">Monitoring</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="incident-history">
+                <h2 style="font-size: 1.75rem; margin-bottom: 1.5rem; color: var(--text-primary);">Recent Incidents</h2>
+                
+                <div class="incident-item">
+                    <div class="incident-header">
+                        <div class="incident-status status-resolved">Resolved</div>
+                        <div class="incident-date">February 10, 2026</div>
+                    </div>
+                    <h4 style="margin-bottom: 0.75rem; color: var(--text-primary);">Brief API Slowdown</h4>
+                    <p style="color: var(--text-secondary); margin: 0; line-height: 1.6;">We experienced elevated API response times between 03:15 and 03:45 UTC due to a database query optimization issue. The issue was identified and resolved within 30 minutes. No data loss occurred.</p>
+                </div>
+                
+                <div class="incident-item">
+                    <div class="incident-header">
+                        <div class="incident-status status-resolved">Resolved</div>
+                        <div class="incident-date">January 28, 2026</div>
+                    </div>
+                    <h4 style="margin-bottom: 0.75rem; color: var(--text-primary);">Discord Integration Disruption</h4>
+                    <p style="color: var(--text-secondary); margin: 0; line-height: 1.6;">Discord webhook notifications were delayed by 5-10 minutes between 14:00 and 15:30 UTC. This was caused by rate limiting on Discord's side during high traffic. We implemented retry logic to prevent future occurrences.</p>
+                </div>
+                
+                <div class="incident-item">
+                    <div class="incident-header">
+                        <div class="incident-status status-resolved">Resolved</div>
+                        <div class="incident-date">January 15, 2026</div>
+                    </div>
+                    <h4 style="margin-bottom: 0.75rem; color: var(--text-primary);">Planned Maintenance</h4>
+                    <p style="color: var(--text-secondary); margin: 0; line-height: 1.6;">Scheduled maintenance window for database upgrades between 02:00 and 04:00 UTC. All services were restored ahead of schedule at 03:30 UTC.</p>
+                </div>
+            </div>
+
+            <div class="status-subscribe">
+                <h3 style="margin-bottom: 1rem; color: var(--text-primary);">Stay Informed</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Subscribe to status updates and incident notifications</p>
+                <div class="subscribe-form">
+                    <input type="email" placeholder="Enter your email" class="form-input">
+                    <button class="btn-primary">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About Campaign Manager</h4>
+                    <p>The most comprehensive D&D campaign management tool designed to help Game Masters organize their worlds and run unforgettable sessions. Built with passion by tabletop enthusiasts for the RPG community.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-reddit"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="features.html">Features Overview</a></li>
+                        <li><a href="pricing.html">Pricing Plans</a></li>
+                        <li><a href="integrations.html">Integrations & API</a></li>
+                        <li><a href="documentation.html">Documentation</a></li>
+                        <li><a href="changelog.html">Changelog & Updates</a></li>
+                        <li><a href="status.html">System Status</a></li>
+                        <li><a href="404.html">404 Page</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="getting-started.html">Getting Started Guide</a></li>
+                        <li><a href="video-tutorials.html">Video Tutorials</a></li>
+                        <li><a href="campaign-templates.html">Campaign Templates</a></li>
+                        <li><a href="character-templates.html">Character Sheet Templates</a></li>
+                        <li><a href="community-forums.html">Community Forums</a></li>
+                        <li><a href="support-center.html">Support Center</a></li>
+                        <li><a href="api-docs.html">API Documentation</a></li>
+                        <li><a href="developer-resources.html">Developer Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="story.html">Our Story</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="press.html">Press Kit</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Campaign Manager. All rights reserved. Made with <i class="fas fa-heart"></i> for the D&D community.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

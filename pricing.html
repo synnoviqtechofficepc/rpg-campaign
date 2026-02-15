@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - Campaign Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-dragon"></i>
+                <span>Campaign Manager</span>
+            </div>
+            <div class="nav-menu">
+                <div class="dropdown">
+                    <button class="nav-link dropdown-toggle">
+                        Home <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="index.html" class="dropdown-item">Home Page 1</a>
+                        <a href="home-2.html" class="dropdown-item">Home Page 2</a>
+                    </div>
+                </div>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="pricing.html" class="nav-link active">Pricing</a>
+                <a href="integrations.html" class="nav-link">Integrations</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                
+                <div class="nav-controls">
+                    <button id="themeToggle" class="icon-btn" title="Toggle Theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button id="rtlToggle" class="icon-btn" title="Toggle RTL">
+                        <i class="fas fa-align-right"></i>
+                    </button>
+                    <button id="loginBtn" class="btn-primary">Login</button>
+                    <button id="logoutBtn" class="btn-secondary" style="display: none;">Logout</button>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Simple, Transparent Pricing</h1>
+            <p>Choose the plan that fits your adventuring needs</p>
+        </div>
+    </section>
+
+    <!-- Pricing Cards -->
+    <section class="section">
+        <div class="container">
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Free</h3>
+                        <div class="price">
+                            <span class="price-amount">$0</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <p>For Campaign Manager</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 1 Active Campaign</li>
+                        <li><i class="fas fa-check"></i> 5 Character Sheets</li>
+                        <li><i class="fas fa-check"></i> 3 Players Maximum</li>
+                        <li><i class="fas fa-check"></i> 100MB Storage</li>
+                        <li><i class="fas fa-check"></i> Basic Session Notes</li>
+                        <li><i class="fas fa-check"></i> Dice Roller</li>
+                        <li><i class="fas fa-times text-muted"></i> Custom Maps</li>
+                        <li><i class="fas fa-times text-muted"></i> Advanced Features</li>
+                        <li><i class="fas fa-times text-muted"></i> Priority Support</li>
+                    </ul>
+                    <button class="btn-outline btn-block">Get Started</button>
+                </div>
+
+                <div class="pricing-card pricing-card-featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Pro</h3>
+                        <div class="price">
+                            <span class="price-amount">$12</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <p>For serious Game Masters</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Unlimited Campaigns</li>
+                        <li><i class="fas fa-check"></i> Unlimited Characters</li>
+                        <li><i class="fas fa-check"></i> Unlimited Players</li>
+                        <li><i class="fas fa-check"></i> 10GB Storage</li>
+                        <li><i class="fas fa-check"></i> Advanced Session Tools</li>
+                        <li><i class="fas fa-check"></i> Custom Map Upload</li>
+                        <li><i class="fas fa-check"></i> NPC Database</li>
+                        <li><i class="fas fa-check"></i> Timeline Management</li>
+                        <li><i class="fas fa-check"></i> Priority Email Support</li>
+                    </ul>
+                    <button class="btn-primary btn-block">Start Free Trial</button>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <div class="price">
+                            <span class="price-amount">$49</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <p>For professional communities</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Everything in Pro</li>
+                        <li><i class="fas fa-check"></i> Unlimited Storage</li>
+                        <li><i class="fas fa-check"></i> Full API Access</li>
+                        <li><i class="fas fa-check"></i> Custom Integrations</li>
+                        <li><i class="fas fa-check"></i> White-Label Options</li>
+                        <li><i class="fas fa-check"></i> Advanced Analytics</li>
+                        <li><i class="fas fa-check"></i> Team Management</li>
+                        <li><i class="fas fa-check"></i> Dedicated Support</li>
+                        <li><i class="fas fa-check"></i> SLA Guarantee</li>
+                    </ul>
+                    <button class="btn-outline btn-block">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- FAQ -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Can I change plans later?</h3>
+                    <p>Absolutely! You can upgrade or downgrade your plan at any time. Changes take effect immediately, and we'll prorate any charges or credits to your account accordingly.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What happens to my data if I downgrade?</h3>
+                    <p>Your data is never deleted. If you downgrade to a plan with fewer features, you'll simply lose access to premium features until you upgrade again. All your campaign data remains safely stored.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you offer discounts for annual billing?</h3>
+                    <p>Yes! Annual subscriptions receive a 20% discount compared to monthly billing. You can switch to annual billing from your account settings at any time.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Is there a free trial for paid plans?</h3>
+                    <p>Pro plans include a 14-day free trial with full access to all features. No credit card required to start your trial. For Enterprise plans, contact our sales team for a custom demo.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What payment methods do you accept?</h3>
+                    <p>We accept all major credit cards (Visa, Mastercard, American Express, Discover), PayPal, and bank transfers for Enterprise accounts. All payments are processed securely through Stripe.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I get a refund if I'm not satisfied?</h3>
+                    <p>We offer a 30-day money-back guarantee for all paid plans. If you're not completely satisfied, contact our support team for a full refund within the first 30 days of your subscription.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section-dark">
+        <div class="container text-center">
+            <h2 class="section-title">Ready to Begin Your Adventure?</h2>
+            <p class="section-subtitle">Start with a free account or try Pro free for 14 days</p>
+            <div class="hero-buttons" style="justify-content: center;">
+                <a href="#" class="btn-large btn-primary">Start Free Trial</a>
+                <a href="#" class="btn-large btn-outline">Create Free Account</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About Campaign Manager</h4>
+                    <p>The most comprehensive D&D campaign management tool designed to help Game Masters organize their worlds and run unforgettable sessions. Built with passion by tabletop enthusiasts for the RPG community.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+                        <a href="#" aria-label="Reddit"><i class="fab fa-reddit"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="features.html">Features Overview</a></li>
+                        <li><a href="pricing.html">Pricing Plans</a></li>
+                        <li><a href="integrations.html">Integrations & API</a></li>
+                        <li><a href="documentation.html">Documentation</a></li>
+                        <li><a href="changelog.html">Changelog & Updates</a></li>
+                        <li><a href="status.html">System Status</a></li>
+                        <li><a href="404.html">404 Page</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources/getting-started.html">Getting Started Guide</a></li>
+                        <li><a href="resources/video-tutorials.html">Video Tutorials</a></li>
+                        <li><a href="resources/campaign-templates.html">Campaign Templates</a></li>
+                        <li><a href="resources/character-templates.html">Character Sheet Templates</a></li>
+                        <li><a href="resources/community-forums.html">Community Forums</a></li>
+                        <li><a href="resources/support-center.html">Support Center</a></li>
+                        <li><a href="resources/api-docs.html">API Documentation</a></li>
+                        <li><a href="resources/developer-resources.html">Developer Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="company/about.html">About Us</a></li>
+                        <li><a href="company/story.html">Our Story</a></li>
+                        <li><a href="company/team.html">Team</a></li>
+                        <li><a href="company/careers.html">Careers</a></li>
+                        <li><a href="company/press.html">Press Kit</a></li>
+                        <li><a href="company/contact.html">Contact Us</a></li>
+                        <li><a href="company/privacy.html">Privacy Policy</a></li>
+                        <li><a href="company/terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Campaign Manager. All rights reserved. Made with <i class="fas fa-heart"></i> for the D&D community.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
